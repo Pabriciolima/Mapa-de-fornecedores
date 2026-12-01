@@ -1,0 +1,1 @@
+{"name":"rede-vw-brasil","private":true,"type":"module","scripts":{"dev":"vite","build":"vite build","preview":"vite preview"},"dependencies":{"react":"^18.3.1","react-dom":"^18.3.1","framer-motion":"^11.18.2","lucide-react":"^0.468.0","d3-geo":"^3.1.1"},"devDependencies":{"vite":"^6.0.0","typescript":"^5.7.0"}}
